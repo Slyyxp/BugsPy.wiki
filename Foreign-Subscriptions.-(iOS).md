@@ -22,4 +22,4 @@ https://secure.bugs.co.kr/member/join/memberMain?fromTp=&rUrl=https%3A%2F%2Fmusi
 ## Purchasing the subscription.
 - Open settings on the Bugs application (Cog located at top-right side of app).
 - Sign in via the account you've just created.
-- Purchase subscription using the payment information you added to your Apple ID earlier.
+- Purchase the Premium 듣기 subscription using the payment information you added to your Apple ID earlier.
